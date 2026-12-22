@@ -127,15 +127,15 @@
 ```
 Strategy backtest: annual excess return = 12%, annual volatility = 18%
 Full Kelly: f* = 0.12 / 0.18^2 = 3.7x leverage
-Expected growth rate at full Kelly: mu - 0.5*sigma^2*f = 12% - 0.5*3.24%*3.7 = 6%
+Expected growth rate at full Kelly: f*mu - 0.5*f^2*sigma^2 = 3.7*12% - 0.5*3.7^2*3.24% = 22%
 Expected max drawdown at full Kelly: approximately 50%+
 
 Half Kelly: f = 1.85x leverage
-Expected growth rate: approximately 4.5%
+Expected growth rate: approximately 17% (75% of full Kelly)
 Expected max drawdown: approximately 25%
 
 Quarter Kelly: f = 0.93x leverage (no leverage needed)
-Expected growth rate: approximately 3%
+Expected growth rate: approximately 10% (44% of full Kelly)
 Expected max drawdown: approximately 12%
 
 Recommendation: half Kelly (1.85x) if drawdown tolerance is 25%;
