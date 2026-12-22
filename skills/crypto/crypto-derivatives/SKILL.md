@@ -39,7 +39,8 @@ Example: 0.01% per 8h = 0.03% daily = 10.95% annualized
 - Mark price is used for liquidation (not last traded price) to prevent manipulation
 - Initial margin: typically 1-5% (20-100x max leverage)
 - Maintenance margin: typically 0.5-2%
-- Liquidation triggers when: position_value * (1 - 1/leverage) loss reached
+- Liquidation triggers when the loss reaches about position_value * (1/leverage - maintenance_margin_rate)
+  Example: 10x leverage with 0.5% maintenance margin is liquidated by a ~9.5% adverse move
 - Insurance fund absorbs remaining loss if liquidation price breached during gap
 
 ### Crypto Futures
