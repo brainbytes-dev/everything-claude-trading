@@ -24,6 +24,10 @@ Classifies the current market regime using statistical methods (hidden Markov mo
 5. **Strategy implications** — Maps regime to expected strategy performance and recommended adjustments.
 6. **Monitoring triggers** — Sets alerts for regime change indicators.
 
+## Optional Input: Crowd Attention and Sentiment
+
+For a single asset, the `market-mood` skill adds recent daily mention counts and a sentiment index as context next to the price-based features. It needs an `ASSETFEED_API_KEY`; the command works without it.
+
 ## Example Usage
 
 **Input:**
