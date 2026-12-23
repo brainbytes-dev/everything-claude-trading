@@ -4,6 +4,12 @@ All notable changes to Everything Claude Trading will be documented in this file
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- `market-mood` skill: daily mention counts and sentiment index per ticker from the AssetFeed API, as an optional input for `/market-regime`
+
 ## [1.0.0] - 2026-03-15
 
 ### Added

@@ -181,7 +181,7 @@ claude /crypto-analysis "ETH on-chain metrics vs price action"
 </details>
 
 <details>
-<summary><strong>Market Data (6)</strong></summary>
+<summary><strong>Market Data (7)</strong></summary>
 
 | Skill | Description |
 |-------|-------------|
@@ -191,6 +191,7 @@ claude /crypto-analysis "ETH on-chain metrics vs price action"
 | `reference-data-management` | Symbology, corporate actions, universe maintenance |
 | `data-quality-monitoring` | Anomaly detection, gap filling, data validation |
 | `api-integration` | Broker API, exchange feed, vendor data integration |
+| `market-mood` | Daily mentions and sentiment index per ticker (needs `ASSETFEED_API_KEY`) |
 
 </details>
 
